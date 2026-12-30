@@ -1,0 +1,11 @@
+[package]
+name = "yachtsenselink-emulator"
+version = "0.1.0"
+edition = "2021"
+description = "Minimal Raymarine YachtSense Link emulator for LightHouse 5 default-route provider selection"
+
+[profile.release]
+opt-level = "s"
+lto = true
+strip = true
+panic = "abort"
